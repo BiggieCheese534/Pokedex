@@ -1,0 +1,204 @@
+body {
+    background-image: url(../Obrazy/tło.jpg);
+    color: white;
+    position: relative;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    background-image: url(../Obrazy/tłoH.png);
+}
+
+#pokedex {
+    position: absolute;
+    right: 0px;
+    top: 25%;
+}
+
+#subH {
+    text-align: center;
+}
+
+h1 {
+    font-size: 60px;
+    
+}
+
+.regiony {
+    font-size: 50px;
+    display: block;
+}
+
+ul {
+    font-size: 50px;
+    list-style-image: url("../Obrazy/pokeicon.png");
+}
+
+.div {
+    width: fit-content;
+    transform: translateX(0);
+    transition: transform 0.2s ease-in-out;
+}
+
+.div:hover {
+    cursor: pointer;
+    transform: translateX(20px);
+}
+
+#subMenu {
+    border: 2px solid rgb(133, 35, 35);
+    border-radius: 10px;
+    background-color: rgb(49, 48, 48);
+    position: fixed;
+    height: 85%;
+    width: 40%;
+    opacity: 0.95;
+    right: 0;
+    bottom: 0;
+    z-index: 9999;
+    transform: translateX(100%);
+}
+
+#subMenu.open {
+animation: 0.5s wysuwanie ease-in-out forwards;
+}
+
+#subMenu.close {
+animation: 0.5s wsuwanie ease-in-out forwards;
+}
+
+
+#regionySiatka {
+    margin-top: 170px;
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 150px;
+}
+
+#regionySiatka a:nth-last-child(2) {
+  grid-column: 2;
+}
+
+#regionySiatka a:last-child {
+  grid-column: 3;
+}
+
+
+#ball {
+    animation: 5s obracanie infinite;
+    margin-left: 10px;
+    
+}
+
+#menu {
+    margin-right: 10px;
+    margin-left: 30px;
+}
+
+#menuShiny {
+    border: 4px solid black;
+    border-radius: 360px;
+    margin-left: 20px;
+    z-index: 9999;
+}
+
+#menuShiny:hover {
+    cursor: pointer;
+}
+
+
+#menu:hover {
+    cursor: pointer;
+    
+}
+
+#home:hover {
+    cursor: pointer;
+}
+
+.ikony {
+    position: absolute;
+    right: 0;
+    top: 50px;
+}
+
+.generacje {
+    margin-left: 10px;
+    text-align: center;
+    width: 400px;
+    height: 450px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    background-color:rgb(35, 32, 35);
+    font-size: 30px;
+}
+
+.generacje:hover {
+    background-color: rgb(54, 50, 54);
+    cursor: pointer;
+}
+
+
+#pokemonySiatka {
+    margin-top: 170px;
+    display: grid;
+    grid-template-columns: repeat(7, auto);
+    gap: 57px;
+    
+}
+
+
+.pokemony {
+    text-align: center;
+    list-style: none;
+    width: 250px;
+    height: 300px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    background-color:rgb(35, 32, 35);
+    font-size: 30px;
+}
+
+.pokemony:hover {
+    background-color:rgb(62, 57, 62); ;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+@keyframes wsuwanie {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes wysuwanie {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+@keyframes obracanie {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

@@ -1,0 +1,102 @@
+body {
+    background-image: url(../Obrazy/tło.jpg);
+    color: white;
+    zoom: 0.9;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    background-image: url(../Obrazy/tłoH.png);
+}
+
+
+h1 {
+    font-size: 60px;
+    
+}
+
+#subMenu {
+    background-color: rgb(49, 48, 48);
+    position: fixed;
+    height: 85%;
+    width: 40%;
+    opacity: 0.95;
+    right: 0;
+    bottom: 0;
+    z-index: 9999;
+    transform: translateX(100%);
+}
+
+#subMenu.open {
+animation: 0.5s wysuwanie ease-in-out forwards;
+}
+
+#subMenu.close {
+animation: 0.5s wsuwanie ease-in-out forwards;
+}
+
+#ball {
+    animation: 5s obracanie infinite;
+    margin-left: 10px;
+    
+}
+
+#menu {
+    margin-right: 10px;
+    margin-left: 30px;
+}
+
+#menu:hover {
+    cursor: pointer;
+    
+}
+
+#home:hover {
+    cursor: pointer;
+}
+
+.ikony {
+    position: absolute;
+    right: 0;
+    top: 50px;
+}
+
+.pokeImg {
+    background-color: rgb(29, 29, 29);
+    image-rendering: pixelated;
+}
+
+@keyframes wsuwanie {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes wysuwanie {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+@keyframes obracanie {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
